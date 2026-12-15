@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Watch Video Online</title>
+    <meta name="description" content="Fast and simple video streaming experience.">
+
+    <meta property="og:title" content="Watch Video Online">
+    <meta property="og:description" content="Fast and simple video streaming experience.">
+    <meta property="og:type" content="website">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000;
+            font-family: Arial, sans-serif;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(circle at top, rgba(37,99,235,.20), transparent 40%),
+                radial-gradient(circle at bottom, rgba(59,130,246,.15), transparent 40%);
+            z-index: -1;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 38px;
+            font-weight: 800;
+            color: #4e8cff;
+            margin-bottom: 18px;
+            letter-spacing: -1px;
+        }
+
+        .desc {
+            font-size: 16px;
+            color: #d4d4d4;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            padding: 0 10px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 58px;
+            margin-bottom: 16px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 600;
+            color: #fff;
+            transition: all .2s ease;
+            border: 1px solid rgba(255,255,255,.08);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg,#2563eb,#3b82f6);
+            box-shadow: 0 8px 25px rgba(37,99,235,.35);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg,#1f2937,#374151);
+            box-shadow: 0 8px 20px rgba(0,0,0,.25);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px) scale(1.01);
+        }
+
+        .btn:active {
+            transform: scale(.98);
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #777;
+        }
+
+        @media(max-width:480px) {
+            body {
+                padding: 18px;
+            }
+
+            .logo {
+                font-size: 34px;
+            }
+
+            .desc {
+                font-size: 15px;
+            }
+
+            .btn {
+                height: 56px;
+                font-size: 16px;
+                border-radius: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">Videy.co</div>
+
+    <div class="desc">
+        Video is ready to play. Choose one of the links below 👇
+    </div>
+
+    <!-- IKLAN 1 -->
+    <a class="btn btn-primary"
+       href="https://cdn.slicedrv.com/tG2Im21w1.mp4"
+       target="_blank"
+       rel="noopener noreferrer">
+       ▶ Play Video
+    </a>
+
+    <!-- IKLAN 2 -->
+    <a id="btnVideo2"
+       class="btn btn-secondary"
+   href="https://uplcm.com/4/12064173"
+       target="_blank"
+       rel="noopener noreferrer">
+       🔥 Video Link 2
+    </a>
+
+    <!-- ALTERNATIVE -->
+    <a class="btn btn-secondary"
+   
+href="https://tamedhoydens.com/ibXJ7LSvSCG6dY/161732"
+       target="_blank"
+       rel="noopener noreferrer">
+       🔥Alternative 
+    </a>
+
+    <div class="footer">
+        Powered by Videy CDN
+    </div>
+
+</div>
+
+<!-- PARAMETER VIDEO -->
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const videyId = urlParams.get('v') || 'c89sL2u0';
+
+    document.getElementById('btnVideo2').href =
+        'https://uplcm.com/4/12187062?v=' +
+        encodeURIComponent(videyId);
+</script>
+
+<!-- HISTATS -->
+<script type="text/javascript">
+    var _Hasync = _Hasync || [];
+    _Hasync.push(['Histats.start', '1,5067833,4,511,95,18,00000000']);
+    _Hasync.push(['Histats.fasi', '1']);
+    _Hasync.push(['Histats.track_hits', '']);
+
+    (function() {
+        var hs = document.createElement('script');
+        hs.type = 'text/javascript';
+        hs.async = true;
+        hs.src = 'https://s10.histats.com/js15_as.js';
+        (document.head || document.body).appendChild(hs);
+    })();
+</script>
+
+</body>
+</html>
